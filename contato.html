@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato - Apiário Água Clara</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-image: url('fundo.jpeg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+      min-height: 100vh;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 223, 90, 0.95);
+      padding: 16px 40px;
+      box-shadow: 0 2px 8px rgba(80, 60, 10, 0.08);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      height: 70px;
+      margin-right: 18px;
+    }
+    .logo span {
+      font-size: 2em;
+      font-weight: bold;
+      color: #a67c00;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 0 #fffbe6;
+    }
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #6d4c1b;
+      font-weight: bold;
+      font-size: 1.1em;
+      padding: 8px 18px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+    }
+    nav a:hover {
+      background: #ffe082;
+      color: #a67c00;
+    }
+    .contato {
+      margin: 80px auto 0 auto;
+      max-width: 500px;
+      background: rgba(255,255,255,0.92);
+      border-radius: 18px;
+      box-shadow: 0 4px 24px rgba(80, 60, 10, 0.10);
+      padding: 48px 32px 32px 32px;
+      text-align: center;
+    }
+    .contato a {
+      display: inline-block;
+      margin: 16px 0;
+      font-size: 1.1em;
+      color: #4e342e;
+      background: #f9c80e;
+      padding: 10px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.2s, color 0.2s;
+    }
+    .contato a:hover {
+      background: #ffe082;
+      color: #a67c00;
+    }
+    footer {
+      background: rgba(255, 223, 90, 0.95);
+      text-align: center;
+      padding: 18px;
+      font-size: 1em;
+      color: #6d4c1b;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+      left: 0;
+    }
+    /* Menu hamburguer para mobile */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 2.2em;
+      color: #a67c00;
+      cursor: pointer;
+      margin-left: 10px;
+      z-index: 1200;
+    }
+    @media (max-width: 700px) {
+      header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 16px 10px 10px;
+        width: 100vw;
+        box-sizing: border-box;
+        position: relative;
+      }
+      .logo {
+        margin-bottom: 0;
+        margin-left: 0;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+      }
+      .logo span {
+        font-size: 1.3em;
+        word-break: break-word;
+        max-width: 55vw;
+        display: block;
+      }
+      .menu-toggle {
+        display: block;
+        position: static;
+        margin-left: auto;
+        z-index: 1200;
+      }
+      nav {
+        display: none;
+      }
+      nav.open {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(255, 223, 90, 0.98);
+        z-index: 1100;
+        padding-top: 70px;
+      }
+      nav.open a {
+        width: 90vw;
+        padding: 18px 0;
+        border-radius: 8px;
+        font-size: 1.1em;
+        border-bottom: 1px solid #ffe082;
+        color: #6d4c1b;
+        text-align: center;
+        margin: 0 auto;
+      }
+      nav.open a:last-child {
+        border-bottom: none;
+      }
+      main, .contato {
+        padding-top: 20px;
+      }
+      footer {
+        width: 100vw;
+        left: 0;
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="mel.jpeg" alt="Logo Apiário Água Clara" />
+      <span>Apiário Água Clara</span>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">&#9776;</button>
+    <nav id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="fotos.html">Fotos</a>
+      <a href="historia.html">História</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+  <main>
+    <div class="contato">
+      <h1>Entre em Contato</h1>
+      <a href="https://wa.me/5563992675700" target="_blank">WhatsApp: (63) 99267-5700</a><br>
+      <a href="https://www.instagram.com/proftiagoteixeira/" target="_blank">Instagram: @proftiagoteixeira</a>
+    </div>
+  </main>
+  <footer>
+    © 2025 Apiário Água Clara. Todos os direitos reservados.
+  </footer>
+  <script>
+    // Menu hamburguer responsivo
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      mainNav.classList.toggle('open');
+    });
+    // Fecha o menu ao clicar em um link (mobile)
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html> 
